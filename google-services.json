@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318282459494",
+    "project_id": "anhua-1",
+    "storage_bucket": "anhua-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318282459494:android:e5d059c2368df7989980a7",
+        "android_client_info": {
+          "package_name": "com.anhua.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWCLHzQBV8KN-dIUYpIai71Eaq8zail2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

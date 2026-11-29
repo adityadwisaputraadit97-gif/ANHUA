@@ -4,7 +4,8 @@ name: Build ANHUA APK
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches:
+      - main
 
 jobs:
   build:
@@ -25,8 +26,8 @@ jobs:
         with:
           gradle-version: '8.9'
 
-    - name: Extract ANHUA project
-  run: unzip -q ANHUA-Android-Project-FIXED.zip -d source
+      - name: Extract ANHUA project
+        run: unzip -q ANHUA-Android-Project-FIXED.zip -d source
 
       - name: Build APK
         run: |

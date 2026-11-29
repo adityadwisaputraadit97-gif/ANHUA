@@ -15,6 +15,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "318282459494-5q86iu67ckdi4c8jgicqrmr4v9gdsmps.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anhua.app",
+            "certificate_hash": "6c2524a1c31886186400761d83cda469e04fa827"
+          }
+        },
+        {
           "client_id": "318282459494-a0eqgcou5cp8014did0uukug32ls2ops.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {

@@ -26,26 +26,13 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Restore Debug Keystore
-        uses: actions/cache@v4
-        with:
-          path: ~/.config/.android/debug.keystore
-          key: anhua-debug-keystore-v1
-
-      - name: Generate Debug Keystore If Missing
+      - name: Restore Permanent Debug Keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANHUA_DEBUG_KEYSTORE }}
         run: |
           mkdir -p ~/.config/.android
-          if [ ! -f ~/.config/.android/debug.keystore ]; then
-            keytool -genkeypair -v \
-              -keystore ~/.config/.android/debug.keystore \
-              -storepass android \
-              -alias AndroidDebugKey \
-              -keypass android \
-              -keyalg RSA \
-              -keysize 2048 \
-              -validity 10000 \
-              -dname "CN=Android Debug,O=Android,C=US"
-          fi
+          echo "$KEYSTORE_BASE64" | base64 --decode > ~/.config/.android/debug.keystore
+          test -s ~/.config/.android/debug.keystore
 
       - name: Extract ANHUA Project
         run: unzip -q ANHUA-Android-Project.zip -d source

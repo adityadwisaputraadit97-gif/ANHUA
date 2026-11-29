@@ -1,4 +1,7 @@
-
+      - name: Generate SHA-1
+        run: |
+          cd source
+          gradle signingReport
 name: Build ANHUA APK
 
 on:

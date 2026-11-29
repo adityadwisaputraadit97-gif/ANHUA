@@ -1,7 +1,3 @@
-      - name: Generate SHA-1
-        run: |
-          cd source
-          gradle signingReport
 name: Build ANHUA APK
 
 on:
@@ -31,6 +27,10 @@ jobs:
 
       - name: Extract ANHUA project
         run: unzip -q ANHUA-Android-Project.zip -d source
+              - name: Generate SHA-1
+        run: |
+          cd source
+          gradle signingReport
       - name: Copy Firebase config
         run: cp google-services.json source/app/google-services.json
       - name: Build APK

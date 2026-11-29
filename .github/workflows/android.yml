@@ -28,7 +28,8 @@ jobs:
 
       - name: Extract ANHUA project
         run: unzip -q ANHUA-Android-Project.zip -d source
-
+      - name: Copy Firebase config
+        run: cp google-services.json source/app/google-services.json
       - name: Build APK
         run: |
           cd source

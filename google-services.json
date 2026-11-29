@@ -31,6 +31,14 @@
           }
         },
         {
+          "client_id": "318282459494-enk9pf4pr22j5f0sll0fude65s80rokv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anhua.app",
+            "certificate_hash": "ee12b92f4a645cd91e2fe20ebb92ef673155fa50"
+          }
+        },
+        {
           "client_id": "318282459494-2kmk5d8lkmsqhk4vorch0ns3di1u06r4.apps.googleusercontent.com",
           "client_type": 3
         }

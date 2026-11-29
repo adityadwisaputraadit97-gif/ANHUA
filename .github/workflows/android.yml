@@ -26,28 +26,36 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Extract ANHUA project
-        run: unzip -q ANHUA-Android-Project.zip -d source
+      - name: Restore Debug Keystore
+        uses: actions/cache@v4
+        with:
+          path: ~/.config/.android/debug.keystore
+          key: anhua-debug-keystore-v1
 
-      - name: Generate Debug Keystore
+      - name: Generate Debug Keystore If Missing
         run: |
           mkdir -p ~/.config/.android
-          keytool -genkeypair -v \
-            -keystore ~/.config/.android/debug.keystore \
-            -storepass android \
-            -alias AndroidDebugKey \
-            -keypass android \
-            -keyalg RSA \
-            -keysize 2048 \
-            -validity 10000 \
-            -dname "CN=Android Debug,O=Android,C=US"
+          if [ ! -f ~/.config/.android/debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore ~/.config/.android/debug.keystore \
+              -storepass android \
+              -alias AndroidDebugKey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
+      - name: Extract ANHUA Project
+        run: unzip -q ANHUA-Android-Project.zip -d source
 
       - name: Generate SHA-1
         run: |
           cd source
           gradle signingReport
 
-      - name: Copy Firebase config
+      - name: Copy Firebase Config
         run: cp google-services.json source/app/google-services.json
 
       - name: Build APK

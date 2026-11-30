@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "318282459494",
+    "project_id": "anhua-1",
+    "storage_bucket": "anhua-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318282459494:android:e5d059c2368df7989980a7",
+        "android_client_info": {
+          "package_name": "com.anhua.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "318282459494-0pacu9r0p9kuc6im0kog7cocciehvnq3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anhua.app",
+            "certificate_hash": "7f1c37543ce02d6b527b2a35b8773692c9b589bc"
+          }
+        },
+        {
+          "client_id": "318282459494-5q86iu67ckdi4c8jgicqrmr4v9gdsmps.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anhua.app",
+            "certificate_hash": "6c2524a1c31886186400761d83cda469e04fa827"
+          }
+        },
+        {
+          "client_id": "318282459494-uju4ujqa9kelq1ei89ntp6cik8v7fuj5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anhua.app",
+            "certificate_hash": "d962b4f3dd81caa6fb587fb36ad1bf4648c200e2"
+          }
+        },
+        {
+          "client_id": "318282459494-2kmk5d8lkmsqhk4vorch0ns3di1u06r4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWCLHzQBV8KN-dIUYpIai71Eaq8zail2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "318282459494-2kmk5d8lkmsqhk4vorch0ns3di1u06r4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

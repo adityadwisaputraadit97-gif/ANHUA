@@ -1,2 +1,1 @@
-# ANHUA
-ANHUA Anime Donghua Music Streaming App
+# Donghua Music Streaming App
